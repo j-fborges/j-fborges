@@ -34,7 +34,6 @@ When I'm not coding, you'll probably find me playing **repique drum** in a carni
 **Backend & Others**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![VTEX IO](https://img.shields.io/badge/VTEX_IO-ED125F?style=flat&logo=vtex&logoColor=white)
 
 ---
 
@@ -55,7 +54,7 @@ When I'm not coding, you'll probably find me playing **repique drum** in a carni
 
 ### 📫 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)][https://linkedin.com/in/j-fborges)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/j-fborges)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contato.joao.pfb@gmail.com)
 
 ---
