@@ -8,11 +8,12 @@
 
 ## 🧑‍💻🛠️ Portfolio Projects - Repositories & branches
 
-| React/Next/Redux | Java Spring Boot| Ruby on Rails | Vue |
-| --- | --- | --- | --- |
-| [Restaurant Food Delivery WebApp](https://github.com/j-fborges/food_delivery) | [Spring Boot Monolith - Online Store Management](https://github.com/j-fborges/java_fullstack_course_ebac/tree/java_springboot) | [Rails Dev Project Portfolio WebApp](https://github.com/j-fborges/rails_dev_portfolio) | [Vue Calculator App](https://github.com/j-fborges/java_fullstack_course_ebac/tree/vue_calculator) |
-| [Fictional Movie Streaming Landing Page](https://github.com/j-fborges/streaming_lp) | [Spring Boot Microservices - Online Store Management](https://github.com/j-fborges/java_store_adm_microservices) |   |   |
-| [Github Repository Explorer SPA](https://github.com/j-fborges/github_repositories) |   |   |   |
+| Category | Projects |
+|----------|----------|
+| **React / Next / Redux** | - [Restaurant Food Delivery WebApp](https://github.com/j-fborges/food_delivery)<br>- [Fictional Movie Streaming Landing Page](https://github.com/j-fborges/streaming_lp)<br>- [Github Repository Explorer SPA](https://github.com/j-fborges/github_repositories) |
+| **Java Spring Boot** | - [Spring Boot Monolith - Online Store Management](https://github.com/j-fborges/java_fullstack_course_ebac/tree/java_springboot)<br>- [Spring Boot Microservices - Online Store Management](https://github.com/j-fborges/java_store_adm_microservices) |
+| **Ruby on Rails** | - [Rails Dev Project Portfolio WebApp](https://github.com/j-fborges/rails_dev_portfolio) |
+| **Vue** | - [Vue Calculator App](https://github.com/j-fborges/java_fullstack_course_ebac/tree/vue_calculator) |
 
 
 ---
