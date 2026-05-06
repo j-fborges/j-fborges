@@ -14,7 +14,16 @@
 | **Java Spring Boot** | - [Spring Boot Monolith - Online Store Management](https://github.com/j-fborges/java_fullstack_course_ebac/tree/java_springboot)<br>- [Spring Boot Microservices - Online Store Management](https://github.com/j-fborges/java_store_adm_microservices) |
 | **Ruby on Rails** | - [Rails Dev Project Portfolio WebApp](https://github.com/j-fborges/rails_dev_portfolio) |
 | **Vue** | - [Vue Calculator App](https://github.com/j-fborges/java_fullstack_course_ebac/tree/vue_calculator) |
+| **Python** | - [Sensor Data API with FastAPI + TimescaleDB](https://github.com/j-fborges/timescale_fastapi) |
 
+
+---
+
+## 🚀 Current Opensource Projects I am contributing with
+
+| Title | Description |
+|-------|-------------|
+| [Pituguês - VS Code Extension](https://github.com/DesignLiquido/vscode) | Visual Studio Code extension for Design Líquido languages and Portugol dialects, including Pituguês - based on python. |
 
 ---
 
